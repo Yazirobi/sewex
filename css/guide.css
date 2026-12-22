@@ -188,7 +188,7 @@
     .gu-basic-wrap { width:560px; }
     .gu-basic-wrap > div { border-radius:15px; }
     .gu-set-bg { margin-top:30px; }
-    .gu-fab-bg h4, .gu-set-bg h4 { left:60px; }
+    .gu-fab-bg h4, .gu-set-bg h4 { left:60px; transform:translate(-50%, -50%); }
     .gu-fab-bg .btn, .gu-set-bg .btn { right:60px; }
 }
 
