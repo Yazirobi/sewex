@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MACHINE GUIDE</title>
+    <!--reset and nav css-->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/nav.css">
+    <!--jQuery-->
+    <script src="js/jquery-1.12.4.min.js"></script>
+    <script>
+        $(function(){
+            //navigation drawer
+            $('#trigger').click(function(e){
+                e.preventDefault();
+                $('nav').toggleClass('active');
+            });
+            //main menu dropdown
+            $('#main-menu > li > a').click(function(e){
+                e.preventDefault();
+                //reset sub-menu
+                var isActive = $(this).hasClass('active');
+                $('#main-menu > li > a').removeClass('active');
+                $('.sub-menu').stop().slideUp();
+                    if(!isActive){
+                        $(this).addClass('active');
+                        $(this).siblings('.sub-menu').stop().slideDown()  
+                    }
+            });
+            //context(sns) menu slide
+            $('.more').click(function(e){
+                e.preventDefault();
+                //reset
+                var isActive = $(this).hasClass('active');
+                $('.more').removeClass('active');
+                $('.context-menu').stop().slideUp();
+                     if(!isActive){
+                        $(this).addClass('active');
+                        $(this).siblings('.context-menu').stop().slideDown()  
+                    }
+            });
+            //nav bar background on scroll
+            $(window).on('scroll', function(){
+            if ($(this).scrollTop() > 800) {
+                $('nav').addClass('dark');
+            } else {
+                $('nav').removeClass('dark');
+                }
+            });
+        });
+    </script>
+</head>
+<body>
+    <!--nav bar-->
+    <nav>
+        <!--logo-->
+        <h1><a href="index.html"><span>SEW</span>EASY</a></h1>
+        <!--trigger button-->
+        <a href="#" id="trigger" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </a>
+        <!--nav drawer with background-->
+        <div class="nd-3"></div>
+        <div class="nd-2"></div>
+        <div class="nd-1">
+            <!--main and sub menu-->
+            <ul id="main-menu">
+                <li>
+                    <a href="#">Machine guide</a>
+                    <ul class="sub-menu">
+                        <li><a href="guide.html">Basic handling</a></li>
+                        <li><a href="#">Learn by garment</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">Maintenance</a>
+                    <ul class="sub-menu">
+                        <li><a href="#">Troubleshooting</a></li>
+                        <li><a href="#">Warranty by brand</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">Repair</a>
+                    <ul class="sub-menu">
+                        <li><a href="#">Find a store</a></li>
+                        <li><a href="#">Service center</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <!--top menu-->
+            <ul class="top-menu">
+                <li><a href="#" title="Login"><i class="bi bi-person-check-fill"></i></a></li>
+                <li><a href="#" title="Register"><i class="bi bi-person-plus-fill"></i></a></li>
+            </ul>
+            <!--trigger for sns-->
+            <a href="#" class="more"><i class="bi bi-three-dots-vertical"></i></a>
+            <!--sns drawer-->
+            <ul class="context-menu">
+                <li><a href="#"><i class="bi bi-facebook"></i></a></li>
+                <li><a href="#"><i class="bi bi-youtube"></i></a></li>
+                <li><a href="#"><i class="bi bi-rss-fill"></i></a></li>
+                <li><a href="#"><i class="bi bi-instagram"></i></a></li>
+            </ul>
+        </div>
+    </nav>
+    <!--guide css-->
+    <link rel="stylesheet" href="css/guide.css">
+    <!--top banner-->
+    <div class="bn gu-top-bn">
+        <div class="bn-txt">
+            <h2><span>A beginner&apos;s guide to</span>sewing machine</h2>
+            <p>기초 세팅부터 실전 재봉까지, 초보자를 위한 입문 가이드입니다.</p>
+        </div>
+    </div>
+    <!--section 1/2-->
+    <section>
+        <h3>Basic knowledge</h3>
+        <p class="gu-subtit">입문자가 꼭 알아야 할 재봉틀 핵심 상식</p>
+        <div class="gu-opt-wrap">
+			<p class="gu-opt-desc-1">재봉에 잘 적용할 수 있도록 기기 선택, 바늘/실, 원단, 그리고 유지 보수의 4가지 파트로 나누어 소개해 드립니다.</p>
+			<div class="gu-opt-bg">
+                <video src="images/gu-opt-video.mp4" autoplay loop muted playsinline preload="auto"></video>
+			</div>
+			<p class="gu-opt-desc-2">첫 재봉틀을 고를 때는 외형이나 가격보다 ‘내부 프레임’과 ‘수직가마 vs 수평가마’를 확인해야 합니다.</p>
+		</div>
+        <div class="gu-bar"></div>
+        <div class="gu-rec-wrap">
+			<div class="gu-rec-bg"></div>
+			<div class="gu-bob-bg">
+				<h4>수평가마 재봉틀</h4>
+                <p>밑실을 넣는 가마가 하늘을 바라보고 있는 ‘수평가마’가 초보자에게 유리합니다.</p>
+				<a href="" class="btn">자세히 보기</a>
+			</div>
+			<div class="gu-lcd-bg">
+				<h4>가정용 컴퓨터 재봉틀</h4>
+                <p>초보 단계에서는 속도 조절이 쉽고 단추구멍 등 다양한 패턴 스티치가 지원되는 가정용 컴퓨터 재봉틀로 시작하는 것을 추천합니다.</p>
+				<a href="" class="btn">자세히 보기</a>
+			</div>
+		</div>
+    </section>
+    <!--second banner-->
+    <div class="gu-mid-bn">
+        <div class="gu-mid-bn-bg"></div>
+        <h5>Machine craft</h5>
+    </div>
+    <!--section 2/2-->
+    <section>
+        <h3>The secret behind numbers</h3>
+        <p class="gu-subtit">바늘과 실의 공식 (숫자의 비밀)</p>
+        <div class="gu-know-bg">
+            <video src="media/gu-know-video.mp4" autoplay loop muted playsinline preload="auto"></video>
+            <div class="gu-know-txt">
+                <h4>Know your machine</h4>
+                <p>겉보기에 비슷해 보이는 보빈도 미세한 높이(mm) 차이가 있습니다. 일반 가정용 재봉틀에는 높이 11.5mm의 표준 규격(Class 15)이 주로 사용됩니다.</p>
+            </div>
+        </div>
+        <div class="gu-tips-wrap">
+            <div class="gu-must-bg">
+                <h4>Protect your machine</h4>
+                <ul>
+                    <li>단차 조절 도구(노루발 수평 도구) 사용</li>
+                    <li>두꺼운 구간은 수동(핸드휠)으로 박기</li>
+                    <li>무리하지 말고 손바느질하기</li>
+                </ul>
+				<a href="" class="btn">자세히 보기</a>
+            </div>
+            <div class="gu-basic-wrap">
+                <div class="gu-fab-bg">
+                    <h4>Needle &amp; thread setup</h4>
+                    <a href="" class="btn">자세히 보기</a>
+                </div>
+                <div class="gu-set-bg">
+                    <h4>Machine settings &amp; feet</h4>
+                    <a href="" class="btn">자세히 보기</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--footer css-->
+    <link rel="stylesheet" href="css/footer.css">
+    <!--footer-->
+    <footer>
+        <!--top button-->
+        <div class="top-btn">
+            <i class="bi bi-chevron-up"></i>
+            <p>TOP</p>
+        </div>
+        <!--menu sets-->
+        <div class="ft-menu-wrap">
+            <input id="ft-menu-1" type="checkbox">
+            <label for="ft-menu-1" class="ft-menu-1">
+                <p>MACHINE GUIDE</p>
+                <span class="up"><i class="bi bi-chevron-up"></i></span>
+                <span class="down"><i class="bi bi-chevron-down"></i></span>
+            </label>
+            <div class="ft-sub-menu ft-sub-menu-1">
+                <a href="guide.html">BASIC HANDLING</a>
+                <a href="">LEARN BY GARMENT</a>
+            </div>
+            <input id="ft-menu-2" type="checkbox">
+            <label for="ft-menu-2" class="ft-menu-2">
+                <p>MAINTENANCE</p>
+                <span class="up"><i class="bi bi-chevron-up"></i></span>
+                <span class="down"><i class="bi bi-chevron-down"></i></span>
+            </label>
+            <div class="ft-sub-menu ft-sub-menu-2">
+                <a href="">TROUBLESHOOTING</a>
+                <a href="">WARRANTY BY BRAND</a>
+            </div>
+            <input id="ft-menu-3" type="checkbox">
+            <label for="ft-menu-3" class="ft-menu-3">
+                <p>REPAIR</p>
+                <span class="up"><i class="bi bi-chevron-up"></i></span>
+                <span class="down"><i class="bi bi-chevron-down"></i></span>
+            </label>
+            <div class="ft-sub-menu ft-sub-menu-3">
+                <a href="">FIND A STORE</a>
+                <a href="">SERVICE CENTER</a>
+            </div>
+        </div>
+        <!--sns and copyright-->
+        <ul class="ft-sns">
+            <li><a href=""><i class="bi bi-facebook"></i></a></li>
+            <li><a href=""><i class="bi bi-youtube"></i></a></li>
+            <li><a href=""><i class="bi bi-rss-fill"></i></a></li>
+            <li><a href=""><i class="bi bi-instagram"></i></a></li>
+        </ul>
+        <p class="ft-copy">&copy; Since 2026 SEW EASY. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
