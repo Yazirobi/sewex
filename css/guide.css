@@ -82,7 +82,7 @@
 .gu-set-bg {
     background:url('../images/gu-set-fhd.jpg') no-repeat center center / cover;
 }
-..gu-must-bg h4,
+.gu-must-bg h4,
 .gu-fab-bg h4,
 .gu-set-bg h4,
 .gu-must-bg .btn,
@@ -287,7 +287,18 @@
     .gu-mid-bn { margin-top:40px; }
     .gu-mid-bn h5 { font-size:30px; }
 
-    .gu-fab-bg{ margin-top:20px; }
-    .gu-must-bg h4, .gu-fab-bg h4, .gu-set-bg h4 { width: 250px; left: 50%; top:20px; text-align: center; }
-    .gu-must-bg .btn, .gu-fab-bg .btn, .gu-set-bg .btn { bottom:20px; }
+    .gu-tips-wrap { margin-top:20px; }
+    .gu-must-bg { height:260px; padding:70px 30px 60px; }
+    .gu-must-bg ul { text-align:center; }
+
+    .gu-fab-bg { margin-top:20px; }
+    .gu-must-bg h4,
+    .gu-fab-bg h4,
+    .gu-set-bg h4 {
+        width:250px; left:50%; top:25px;
+        text-align:center; transform:translateX(-50%);
+    }
+    .gu-must-bg .btn,
+    .gu-fab-bg .btn,
+    .gu-set-bg .btn { bottom:25px; }
 }
