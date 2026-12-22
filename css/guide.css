@@ -1,0 +1,293 @@
+@charset "utf-8";
+
+/*===== COMMON / BASE STYLES =====*/
+.btn { color:var(--SEpaper); border:2px solid var(--SEpaper); }
+.btn:hover { color:var(--SEink); background:var(--SElightBurgundy); }
+.gu-subtit { text-align:center; }
+.gu-top-bn {
+    background:url('../images/gu-top-bn-fhd.jpg') no-repeat center center / cover fixed;
+}
+
+/*===== TRAVEL PACKAGE (COMMON) =====*/
+.gu-opt-bg,
+.gu-bob-bg,
+.gu-lcd-bg { color:var(--SEpaper); }
+
+.gu-opt-bg {
+    position:relative; text-align:center; overflow: hidden;
+}
+.gu-opt-bg video { width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block }
+
+.gu-lcd-bg { text-align:center; z-index: 1;} 
+.gu-bar {
+    width:263px; height:17px;
+    background:url('../images/gu-bar.png') no-repeat;
+}
+
+.gu-rec-wrap { position:relative; width:100%; }
+.gu-rec-wrap > div { position:absolute; }
+.gu-rec-bg {
+    z-index:9;
+    background:url('../images/gu-rec.png') no-repeat center center / cover;
+}
+.gu-bob-bg {
+    background:url('../images/gu-bob-fhd.jpg') no-repeat center center / cover;
+}
+.gu-lcd-bg {
+    background:url('../images/gu-lcd-fhd.jpg') no-repeat center center / cover;
+}
+
+/*===== CONTENTS BANNER (COMMON) =====*/
+.gu-mid-bn {
+    position:relative; width:100%;
+    background:url('../images/gu-mid-bn.jpg') no-repeat center center / cover fixed;
+}
+.gu-mid-bn h5 {
+    position:absolute; left:50%; top:50%;
+    color:var(--SEpaper); transform:translate(-50%, -50%);
+}
+
+/*===== STAR SHIP (COMMON) =====*/
+.gu-know-bg {
+    position:relative; width:100%; border-radius:10px; overflow:hidden;
+}
+.gu-know-bg video {
+    display:block; width:100%; height:auto;
+}
+.gu-know-txt {
+    position:absolute; left:50%; top:50%; z-index:1;
+    color:var(--SEpaper); text-align:center; transform:translate(-50%, -50%);
+}
+.gu-know-txt h4 { margin:0 auto; }
+.gu-know-txt p { padding-top:10px; }
+
+.gu-tips-wrap h4,
+.gu-tips-wrap p { color:var(--SEpaper); }
+
+.gu-must-bg {
+    position:relative; border-radius:10px;
+    background:url('../images/gu-must-fhd.jpg') no-repeat center center / cover;
+}
+.gu-must-bg ul { color: var(--SEpaper); }
+.gu-must-bg .btn { position:absolute; left:50%; transform:translateX(-50%); }
+
+.gu-basic-wrap > div { position:relative; border-radius:10px; }
+
+.gu-fab-bg {
+    background:url('../images/gu-fab-fhd.jpg') no-repeat center center / cover;
+}
+.gu-set-bg {
+    background:url('../images/gu-set-fhd.jpg') no-repeat center center / cover;
+}
+..gu-must-bg h4,
+.gu-fab-bg h4,
+.gu-set-bg h4,
+.gu-must-bg .btn,
+.gu-fab-bg .btn,
+.gu-set-bg .btn { position:absolute; }
+
+
+/*==================================================
+  PC & LARGE DESKTOP (1050px 이상 공통)
+==================================================*/
+@media screen and (min-width:1050px) {
+    .gu-opt-wrap { display:flex; justify-content:center; }
+    .gu-opt-wrap p { width:290px; }
+    .gu-opt-desc-1 { text-align:right; }
+
+    .gu-bob-bg p { width:310px; }
+    .gu-lcd-bg p { padding-top:50px; } 
+
+    .gu-know-bg { height:400px; }
+    .gu-know-txt { width:380px; }
+
+    .gu-tips-wrap { display:flex; justify-content:space-between; margin-top:40px; }
+    .gu-must-bg ul { padding-top:15px; }
+    .gu-fab-bg, .gu-set-bg { height:185px; }
+    .gu-fab-bg h4,
+    .gu-set-bg h4,
+    .gu-fab-bg .btn,
+    .gu-set-bg .btn { top:50%; transform:translateY(-50%); }
+}
+
+
+/*==================================================
+  1. LARGE DESKTOP (1400px 이상)
+==================================================*/
+@media screen and (min-width:1400px) {
+    /* TRAVEL PACKAGE */
+    .gu-opt-wrap { margin-top:50px; }
+    .gu-opt-desc-1 { padding-top:300px; }
+    .gu-opt-desc-2 { padding-top:500px; }
+    .gu-opt-bg { width:500px; height:600px; margin:0 50px; }
+
+    .gu-bar { margin:100px auto 50px; }
+
+    .gu-rec-wrap { height:805px; }
+    .gu-rec-bg { left:525px; top:0; width:200px; height:250px; }
+    .gu-bob-bg { left:0; top:125px; width:750px; height:500px; padding:100px; }
+    .gu-bob-bg p { padding-top:50px; }
+    .gu-bob-bg .btn { left:100px; bottom:100px; }
+    .gu-lcd-bg { right:0; top:125px; width:450px; height:600px; padding:100px; }
+    .gu-lcd-bg h4 { white-space: nowrap; margin-left: -100%; margin-right: -100%; }
+    .gu-lcd-bg .btn { left: 50%; bottom:100px; transform:translateX(-50%); }
+
+    /* CONTENTS BANNER */
+    .gu-mid-bn { height:600px; margin-top:100px; }
+    .gu-mid-bn h5 { font-size:54px; }
+
+    /* STAR SHIP */
+    .gu-know-bg { margin-top:50px; border-radius:20px; }
+    .gu-know-txt h4 { width:240px; }
+    .gu-know-txt p { padding-top:15px; }
+
+    .gu-must-bg { width:500px; height:500px; padding:100px; border-radius:20px; }
+    .gu-must-bg .btn { bottom:100px; }
+    .gu-basic-wrap { width:800px; }
+    .gu-basic-wrap > div { border-radius:20px; }
+    .gu-fab-bg { height:225px; }
+    .gu-set-bg { height:225px; margin-top:50px; }
+    .gu-fab-bg h4, .gu-set-bg h4 { left:100px; }
+    .gu-fab-bg .btn, .gu-set-bg .btn { right:100px; }
+}
+
+
+/*==================================================
+  2. DESKTOP (1050px ~ 1399px)
+==================================================*/
+@media screen and (min-width:1050px) and (max-width:1399px) {
+    /* TRAVEL PACKAGE */
+    .gu-opt-wrap { margin-top:40px; }
+    .gu-opt-desc-1 { padding-top:200px; }
+    .gu-opt-desc-2 { padding-top:300px; }
+    .gu-opt-bg { width:350px; height:420px; margin:0 40px; }
+
+    .gu-bar { margin:80px auto 40px; }
+
+    .gu-rec-wrap { height:575px; }
+    .gu-rec-bg { left:330px; top:0; width:100px; height:125px; }
+    .gu-bob-bg { left:0; top:50px; width:450px; height:300px; padding:60px; }
+    .gu-bob-bg p { width:300px; padding-top:20px;  }
+    .gu-bob-bg .btn { left:60px; bottom:60px; }
+    .gu-lcd-bg { right:0; top:125px; width:350px; height:450px; padding:60px; }
+    .gu-lcd-bg .btn { left: 50%; bottom:60px; transform:translateX(-50%); }
+
+    /* CONTENTS BANNER */
+    .gu-mid-bn { height:500px; margin-top:80px; }
+    .gu-mid-bn h5 { font-size:42px; }
+
+    /* STAR SHIP */
+    .gu-know-bg { margin-top:40px; border-radius:15px; }
+    .gu-know-txt h4 { width:250px; line-height:22px; }
+
+    .gu-must-bg { width:400px; height:400px; padding:60px; border-radius:15px; }
+    .gu-must-bg .btn { bottom:60px; }
+    .gu-basic-wrap { width:560px; }
+    .gu-basic-wrap > div { border-radius:15px; }
+    .gu-set-bg { margin-top:30px; }
+    .gu-fab-bg h4, .gu-set-bg h4 { left:60px; }
+    .gu-fab-bg .btn, .gu-set-bg .btn { right:60px; }
+}
+
+
+
+/*==================================================
+  TABLET & MOBILE (1049px 이하 공통)
+==================================================*/
+@media screen and (max-width:1049px) {
+    .gu-opt-wrap > p { position:absolute; }
+    .gu-bob-bg p { padding-top:20px; }
+    .gu-mid-bn { height:400px; }
+
+    .gu-know-bg { margin-top:30px; }
+    .gu-know-txt h4 { width:250px; line-height:22px; }
+
+    .gu-must-bg { padding:60px 40px; }
+    .gu-must-bg .btn { bottom:60px; }
+
+    /* 수정: 공통 높이(height) 추가 */
+    .gu-fab-bg, .gu-set-bg { height:180px; }
+    .gu-set-bg { margin-top:20px; }
+    .gu-fab-bg h4, .gu-set-bg h4,
+    .gu-fab-bg .btn, .gu-set-bg .btn { left:50%; transform:translateX(-50%); }
+}
+
+
+
+
+/*==================================================
+  3. TABLET (740px ~ 1049px)
+==================================================*/
+@media screen and (min-width:740px) and (max-width:1049px) {
+    /* TRAVEL PACKAGE */
+    .gu-opt-wrap { position:relative; width:560px; height:420px; margin:30px auto 0; }
+    .gu-opt-desc-1 { text-align:right; width: 139px; left:-60px; top:30%; }
+    .gu-opt-desc-2 { width: 149px; right:-60px; bottom:25%;  }
+    .gu-opt-bg {
+        position:absolute; left:50%; top:0; width:350px; height:420px; 
+        transform:translateX(-50%);
+    }
+
+    .gu-bar { margin:60px auto 30px; }
+
+    .gu-rec-wrap { height:575px; }
+    .gu-rec-bg { left:330px; top:0; width:100px; height:125px; }
+    .gu-bob-bg { left:0; top:50px; width:450px; height:300px; padding:60px; }
+    .gu-bob-bg p { width:240px; }
+    .gu-bob-bg .btn { left:60px; bottom:60px; }
+    .gu-lcd-bg { right:0; top:125px; width:350px; height:450px; padding:60px; }
+    .gu-lcd-bg p { padding-top:50px; }
+    .gu-lcd-bg .btn { left:50%; bottom:60px; transform:translate(-50%); }
+
+    /* CONTENTS BANNER */
+    .gu-mid-bn { margin-top:60px; }
+    .gu-mid-bn h5 { font-size:42px; }
+
+    /* STAR SHIP */
+    .gu-know-bg { height:400px; }
+    .gu-know-txt { width:380px; }
+
+    .gu-tips-wrap { display:flex; justify-content:space-between; margin-top:30px; }
+    .gu-must-bg { width:40%; }
+    .gu-must-bg ul { padding-top:15px; 
+    }
+    .gu-basic-wrap { width:57%; }
+    .gu-fab-bg h4, .gu-set-bg h4 { top:50px; white-space: nowrap; }
+    .gu-fab-bg .btn, .gu-set-bg .btn { bottom:50px; }
+}
+
+
+/*==================================================
+  4. MOBILE (739px 이하)
+==================================================*/
+@media screen and (max-width:739px) {
+    /* TRAVEL PACKAGE */
+    .gu-opt-wrap {
+        position:relative; width:100%; height:565px; margin:20px auto 0; text-align:center;
+    }
+    .gu-opt-wrap > p { width:100%; }
+    .gu-opt-wrap .gu-opt-desc-1 { top:420px; }
+    .gu-opt-wrap .gu-opt-desc-2 { top:500px; }
+    .gu-opt-bg { top:0; width:100%; height:400px; }
+
+    .gu-bar { margin:40px auto 20px; }
+
+    .gu-rec-wrap { height:720px; }
+    .gu-rec-bg { left:20px; top:215px; width:100px; height:125px; }
+    .gu-bob-bg { top:0; width:100%; height:300px; padding:40px; }
+    .gu-bob-bg .btn { right:40px; bottom:40px; }
+
+    .gu-lcd-bg { bottom:0; width:100%; height:400px; padding:40px; text-align:center; }
+    .gu-lcd-bg p { padding-top:40px; }
+    .gu-lcd-bg .btn { left:50%; bottom:40px; transform:translateX(-50%); }
+    /* CONTENTS BANNER */
+    .gu-mid-bn { margin-top:40px; }
+    .gu-mid-bn h5 { font-size:30px; }
+
+    .gu-fab-bg{ margin-top:20px; }
+    .gu-must-bg h4, .gu-fab-bg h4, .gu-set-bg h4 { width: 250px; left: 50%; top:20px; text-align: center; }
+    .gu-must-bg .btn, .gu-fab-bg .btn, .gu-set-bg .btn { bottom:20px; }
+}
