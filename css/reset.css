@@ -13,7 +13,7 @@
 /*=== common ===*/
 :root { --SEpaper: #fffcf9; --SEink: #3a3936; --SEburgundy: #6B1D2F; --SElightBurgundy: #AB888C; --SEgreyBurgundy: #988E8F; --SEaccentGold: #AF8A5F; --SEtextShadow: .02em .02em .04em rgba(0, 0, 0, .5); }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { width: 100%; max-width: 100%; font-family: "Chosun Sg", "Noto Sans KR", sans-serif; line-height: 1.65; font-size: 1rem; color: var(--SEink); background: var(--SEpaper); overflow-x: hidden; }
+html, body { width: 100%; max-width: 100%; font-family: "Chosun Sg", "Noto Sans KR", sans-serif; line-height: 1.65; font-size: 1rem; color: var(--SEink); background: var(--SEpaper); overflow-x: hidden; }
 ul { list-style: none; }
 a, input, label, textarea, img { display: block; }
 a { color: var(--SEink); text-decoration: none; outline: 0; }
