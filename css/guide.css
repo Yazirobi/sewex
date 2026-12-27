@@ -1,14 +1,14 @@
 @charset "utf-8";
 
 /*===common===*/
-.bn { position: relative; height: 100vh; color: var(--SEpaper); text-align: center; clip-path: inset(0); }
+.bn { position: relative; width: 100%; height: 100vh; overflow: hidden; color: var(--SEpaper); text-align: center; clip-path: inset(0); }
 .bn-txt { position: absolute; z-index: 1; top: 50%; width: 100%; transform: translateY(-50%); }
 .bn p { padding-top: 5px; text-shadow: var(--SEtextShadow); }
 .btn { position: absolute; padding: 20px; line-height: 0; border-radius: 20px; color: var(--SEpaper); border: 1.5px solid var(--SEaccentGold); background: rgba(255, 255, 255, .2); transition: background 0.15s ease; }
 .btn:hover { color: var(--SEpaper); background: var(--SEgreyBurgundy); }
 .gu-subtit { text-align: center; }
 .gu-top-bn { position: relative; clip-path: inset(0); }
-.gu-top-bn::before { content: ""; position: fixed; top: 0; left: 0; width: 100%; height: 100vh; background: url('../images/gu-top-bn.jpg') no-repeat center center / cover; z-index: -1; }
+.gu-top-bn::before { content: ""; position: fixed; top: 0; left: 0; right: 0; width: 100%; height: 100vh; background: url('../images/gu-top-bn.jpg') no-repeat center center / cover; z-index: -1; }
 .gu-opt-bg, .gu-bob-bg, .gu-lcd-bg { color:var(--SEpaper); }
 .gu-opt-bg { position: relative; text-align: center; overflow: hidden; }
 .gu-opt-bg video { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -18,8 +18,8 @@
 .gu-rec-bg { z-index: 9; background: url('../images/gu-rec.png') no-repeat center center / cover; }
 .gu-bob-bg { background: url('../images/gu-bob.jpg') no-repeat center center / cover; }
 .gu-lcd-bg { text-align: center; background: url('../images/gu-lcd.jpg') no-repeat center center / cover; }
-.gu-mid-bn { position: relative; clip-path: inset(0); }
-.gu-mid-bn-bg { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; background: url('../images/gu-mid-bn.jpg') no-repeat center center / cover; z-index: -1; }
+.gu-mid-bn { position: relative; width: 100%; overflow: hidden; clip-path: inset(0); }
+.gu-mid-bn-bg { position: fixed; top: 0; left: 0; right: 0; width: 100%; height: 100vh; background: url('../images/gu-mid-bn.jpg') no-repeat center center / cover; z-index: -1; }
 .gu-mid-bn h5 { position: absolute; z-index: 1; left: 50%; top: 50%; color: var(--SEpaper); transform: translate(-50%, -50%); }
 .gu-know-bg { position: relative; border-radius: 10px; overflow: hidden; }
 .gu-know-bg video { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -47,9 +47,9 @@
 .gu-bob-bg p { width: 310px; }
 .gu-lcd-bg p { padding-top: 50px; } 
 .gu-know-bg { height: 400px; }
-.gu-know-txt { width: 90%; }
-.gu-know-txt .hook { font-size: 9rem; }
-.gu-know-txt p { left: 53%; top: 30%; width: 700px; padding: 15px 130px 15px 30px; }
+.gu-know-txt { width: 100%; }
+.gu-know-txt .hook { padding-left: 25px; font-size: 9rem; }
+.gu-know-txt p { left: auto; right: 0; top: 30%; width: 700px; padding: 15px 130px 15px 30px; }
 .gu-tips-wrap { display: flex; justify-content: space-between; margin-top: 40px; }
 .gu-fab-bg, .gu-set-bg { height: 185px; }
 .gu-fab-bg h4, .gu-set-bg h4, .gu-fab-bg .btn, .gu-set-bg .btn { top: 50%; transform: translateY(-50%); }
@@ -140,7 +140,7 @@
 .gu-know-bg { height: 400px; }
 .gu-know-txt { width: 100%; padding: 15px; }
 .gu-know-txt .hook { font-size: 7rem; line-height: 0.79; }
-.gu-know-txt p { left: 53%; top: 15%; width: 470px; padding: 15px 160px 15px 30px; }
+.gu-know-txt p { left: auto; right: 0; top: 15%; width: 470px; padding: 15px 160px 15px 30px; }
 .gu-tips-wrap { display: flex; justify-content: space-between; margin-top: 30px; }
 .gu-care-bg { width: 40%; padding: 50px 20px 40px; }
 .gu-care-bg h4 { white-space: normal; }
