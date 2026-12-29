@@ -1,56 +1,37 @@
-    <!--footer css-->
-    <link rel="stylesheet" href="css/footer.css">
-    <!--footer-->
-    <footer>
-        <!--top button-->
-        <div class="top-btn">
-            <i class="bi bi-chevron-up"></i>
-            <p>TOP</p>
-        </div>
-        <!--menu sets-->
-        <div class="ft-menu-wrap">
-            <!--machine guide-->
-            <input id="ft-menu-1" type="checkbox">
-            <label for="ft-menu-1" class="ft-menu-1">
-                <p>MACHINE GUIDE</p>
-                <span class="up"><i class="bi bi-chevron-up"></i></span>
-                <span class="down"><i class="bi bi-chevron-down"></i></span>
-            </label>
-            <div class="ft-sub-menu ft-sub-menu-1">
-                <a href="guide.php">BASIC HANDLING</a>
-                <a href="">LEARN BY GARMENT</a>
-            </div>
-            <!--maintenance-->
-            <input id="ft-menu-2" type="checkbox">
-            <label for="ft-menu-2" class="ft-menu-2">
-                <p>MAINTENANCE</p>
-                <span class="up"><i class="bi bi-chevron-up"></i></span>
-                <span class="down"><i class="bi bi-chevron-down"></i></span>
-            </label>
-            <div class="ft-sub-menu ft-sub-menu-2">
-                <a href="">TROUBLESHOOTING</a>
-                <a href="">WARRANTY BY BRAND</a>
-            </div>
-            <!--repair-->
-            <input id="ft-menu-3" type="checkbox">
-            <label for="ft-menu-3" class="ft-menu-3">
-                <p>REPAIR</p>
-                <span class="up"><i class="bi bi-chevron-up"></i></span>
-                <span class="down"><i class="bi bi-chevron-down"></i></span>
-            </label>
-            <div class="ft-sub-menu ft-sub-menu-3">
-                <a href="">FIND A STORE</a>
-                <a href="">SERVICE CENTER</a>
-            </div>
-        </div>
-        <!--sns and copyright-->
-        <ul class="ft-sns">
-            <li><a href=""><i class="bi bi-facebook"></i></a></li>
-            <li><a href=""><i class="bi bi-youtube"></i></a></li>
-            <li><a href=""><i class="bi bi-rss-fill"></i></a></li>
-            <li><a href=""><i class="bi bi-instagram"></i></a></li>
-        </ul>
-        <p class="ft-copy">&copy; Since 2026 SEW EASY. All Rights Reserved.</p>
-    </footer>
-</body>
-</html>
+@charset "utf-8";
+
+/*===common===*/
+footer { position: relative; margin-top: 120px; padding-bottom: 200px; border-top: 1px dotted var(--SEgreyBurgundy); font-weight: 300; }
+.top-btn { position: absolute; left: 50%; top: -20px; display: flex; flex-direction: column; justify-content: center; align-items: center; width: 40px; height: 40px; padding: 6px; font-size: 12px; background: var(--SEpaper); border: 1px dotted var(--SEgreyBurgundy); border-radius: 50%; transform: translateX(-50%); cursor: pointer; }
+.ft-menu-wrap input { display: none; }
+.ft-menu-wrap label { color: var(--SEgreyBurgundy); }
+.ft-sns { display: flex; justify-content: center; }
+.ft-sns a { padding: 0 10px; font-size: 23px; opacity: .5; }
+.ft-copy { text-align: center; }
+
+/*===740px and above===*/
+@media screen and (min-width: 740px) {
+.ft-menu-wrap label span { display: none; }
+.ft-menu-wrap { position: relative; width: 720px; height: 165px; margin: 100px auto; }
+.ft-menu-wrap label { position: absolute; top: 0; padding-left: 15px; }
+.ft-sub-menu { position: absolute; top: 0; padding: 50px 0 0 15px; border-left: 1px dotted var(--SEgreyBurgundy); }
+.ft-menu-1, .ft-sub-menu-1 { left: 0; }
+.ft-menu-2, .ft-sub-menu-2 { left: 270px; }
+.ft-menu-3, .ft-sub-menu-3 { left: 540px; }
+.ft-sub-menu a { padding: 5px 0; }
+.ft-copy { padding-top: 20px; }
+}
+
+/*===739px and below===*/
+@media screen and (max-width: 739px) {
+.ft-menu-wrap { margin: 50px 0; }
+.ft-menu-wrap label { position: relative; display: block; height: 40px; padding: 13px 0 0 25px; cursor: pointer; border-bottom: 1px dotted var(--SEgreyBurgundy); }
+.ft-menu-wrap label span { position: absolute; right: 25px; top: 14px; font-size: 16px; transition: opacity 0.2s ease-in; }
+.ft-menu-wrap label .up { opacity: 0; }
+input:checked + label .up { opacity: 1; }
+input:checked + label .down { opacity: 0; }
+.ft-sub-menu { height: 0; padding: 5px 0; overflow: hidden; transition: height 0.3s ease-in; }
+#ft-menu-1:checked ~ .ft-sub-menu-1, #ft-menu-2:checked ~ .ft-sub-menu-2, #ft-menu-3:checked ~ .ft-sub-menu-3 { height: 90px; }
+.ft-sub-menu a { padding: 5px 0 0 50px; }
+.ft-copy { padding-top: 15px; font-size: 13px; }
+}
